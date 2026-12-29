@@ -1,0 +1,38 @@
+{
+  "info": {
+    "Name": "Mass Favorite",
+    "Category": 3,
+    "Order": 11,
+    "mini_description": "Favorites an asset or bundle from every cookie in the pool",
+    "ReadMe": "",
+    "info": {
+      "solver": false,
+      "cookies_required": true,
+      "output": false
+    }
+  },
+  "inputs": {
+    "threads": {
+      "Type": "number",
+      "Argument": "threads",
+      "Default": 100,
+      "Max": 10000,
+      "Min": 1,
+      "Description": "Threads allow a program to perform multiple tasks at the same time.",
+      "Required": true
+    },
+    "asset_id": {
+      "Type": "number",
+      "Argument": "asset_id",
+      "Description": "Asset ID:",
+      "Required": true
+    },
+    "Is Bundle": {
+      "Type": "bool",
+      "Argument": "is_bundle",
+      "Default": false,
+      "Description": "Is Bundle:",
+      "Required": false
+    }
+  }
+}

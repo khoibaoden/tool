@@ -1,0 +1,48 @@
+{
+  "info": {
+    "Name": "Cookie Checker",
+    "Category": 1,
+    "Order": 7,
+    "mini_description": "Check/scrape live cookies",
+    "ReadMe": "",
+    "info": {
+      "solver": false,
+      "cookies_required": true,
+      "output": true
+    }
+  },
+  "inputs": {
+    "amount": {
+      "Type": "number",
+      "Default": 0,
+      "Max": 0,
+      "Min": 0,
+      "Description": "Amount of valids before stopping. ( 0 for infinite )",
+      "Required": true,
+      "Argument": "amount"
+    },
+    "threads": {
+      "Type": "number",
+      "Argument": "threads",
+      "Default": 100,
+      "Max": 10000,
+      "Min": 1,
+      "Description": "Threads allow a program to perform multiple tasks at the same time.",
+      "Required": true
+    },
+    "Scrape hit data": {
+      "Type": "bool",
+      "Default": true,
+      "Argument": "check_hits",
+      "Description": "you fr?, fine.. it scrapes for (Robux, items, etc..)",
+      "Required": false
+    },
+    "In-depth scraper": {
+      "Type": "bool",
+      "Default": false,
+      "Argument": "in_depth",
+      "Description": "Also scrape Pending Robux, collectibles RAP, group count, and email verification status.",
+      "Required": false
+    }
+  }
+}

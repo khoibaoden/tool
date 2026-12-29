@@ -1,0 +1,38 @@
+{
+  "info": {
+    "Name" : "RoPro Rep Botter",
+    "Category" : 2,
+    "Order" : 5,
+    "mini_description": "Bot Ropro profile reputation (add or remove)",
+    "ReadMe" : "",
+    "info": {
+      "solver": false,
+      "cookies_required": true,
+      "output": false
+    }
+  },
+  "inputs": {
+    "threads": {
+        "Type" : "number",
+        "Argument" : "threads",
+        "Default" : 10,
+        "Max" : 1000,
+        "Min" : 1,
+        "Description" : "Threads allow a program to perform multiple tasks at the same time.",
+        "Required" : true
+    },
+    "target user_id": {
+      "Type": "text",
+      "Argument": "target",
+      "Description": "targeted user ID to bot reputation for",
+      "Required": true
+    },
+    "mode": {
+      "Type": "text",
+      "Argument": "mode",
+      "Default": "add",
+      "Description": "Reputation action (add or remove)",
+      "Required": true
+    }
+  }
+}

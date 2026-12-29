@@ -1,0 +1,59 @@
+{
+  "info": {
+    "Name": "Discord RPC & Webhook",
+    "Category": 5,
+    "Order": 5,
+    "mini_description": "Verify Discord Named Pipe Rich Presence (discord-ipc-0) and Webhook embeds",
+      "ReadMe": "# Discord RPC & Webhook\n\nNative NOTHINGTODO Discord integration.\n\n- Probes `\\\\.\\pipe\\discord-ipc-0..3` using native Windows Named Pipe IPC frames (`SET_ACTIVITY`).\n- Sends a test embed notification to `Tool_Settings.Webhook` (or `--webhook`) cleanly.\n- Configured utility modules automatically post a completion summary when `Tool_Settings.Webhook` is set.",
+    "info": {
+      "solver": false,
+      "cookies_required": false,
+      "proxy_use": false,
+      "output": false
+    }
+  },
+  "inputs": {
+    "test_rpc": {
+      "Type": "bool",
+      "Argument": "test_rpc",
+      "Default": true,
+      "Description": "Attempt handshake and SET_ACTIVITY frame over Discord local IPC pipe.",
+      "Required": false
+    },
+    "client_id": {
+      "Type": "text",
+      "Argument": "client_id",
+      "Default": "1205482910000000000",
+      "Description": "Discord Application ID for IPC Rich Presence handshake.",
+      "Required": false
+    },
+    "rpc_state": {
+      "Type": "text",
+      "Argument": "rpc_state",
+      "Default": "NOTHINGTODO Workbench Active",
+      "Description": "State string shown on Rich Presence when connected.",
+      "Required": false
+    },
+    "send_webhook": {
+      "Type": "bool",
+      "Argument": "send_webhook",
+      "Default": true,
+      "Description": "Send a test notification embed to your configured Discord Webhook.",
+      "Required": false
+    },
+    "webhook_url": {
+      "Type": "text",
+      "Argument": "webhook",
+      "Default": "",
+      "Description": "Optional override for Tool_Settings.Webhook in EngineConfig.json.",
+      "Required": false
+    },
+    "message": {
+      "Type": "text",
+      "Argument": "message",
+      "Default": "NOTHINGTODO utility diagnostics ping completed.",
+      "Description": "Description text included in the test Discord Webhook embed.",
+      "Required": false
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "info": {
+    "Name" : "Account Checker",
+    "Category" : 1,
+    "Order" : 2,
+    "mini_description": "Auto check combo list and scrape hits",
+    "ReadMe" : "",
+    "info": {
+      "solver": true,
+      "cookies_required": false,
+      "output": true
+    }
+  },
+  "inputs": {
+    "threads": {
+        "Type" : "number",
+        "Argument" : "threads",
+        "Default" : 100,
+        "Max" : 10000,
+        "Min" : 1,
+        "Description" : "Threads allow a program to perform multiple tasks at the same time.",
+        "Required" : true
+    },
+    "password template" : {
+      "Type" : "text",
+      "Default" : "NothingToDoPass",
+      "Argument" : "password_template",
+      "Description" : "password base for password changer {template}@8K21",
+      "Required" : false
+    },
+    "scrape hits" : {
+      "Type" : "bool",
+      "Default" : true,
+      "Argument" : "check_hits",
+      "Description" : "scrape the valid account for valuable (robux, groups, etc..)",
+      "Required" : false
+    },
+    "change hit password" : {
+      "Type" : "bool",
+      "Default" : true,
+      "Argument" : "change_passwords",
+      "Description" : "change password to secure the account",
+      "Required" : false
+    }
+  }
+}

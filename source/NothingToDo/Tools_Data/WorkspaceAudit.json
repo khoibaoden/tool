@@ -1,0 +1,24 @@
+{
+  "info": {
+    "Name": "Input & Output Audit",
+    "Category": 5,
+    "Order": 3,
+    "mini_description": "Verify all 7 Input/*.txt files and OutputFormat.json template integrity",
+    "ReadMe": "# Input & Output Audit\n\nReconstructed from `WC93B1mv.AULhIXT4` (`0x1407720a0`) and `WC93B1mv.TTOTuwgKWAi4` (`0x140775640`).\n\nAudits `Proxies.txt`, `Cookies.txt`, `RproCookies.txt`, `Combos.txt`, `Upg.txt`, `GroupIds.txt`, `Upc.txt` and `Config/OutputFormat.json`.",
+    "info": {
+      "solver": false,
+      "cookies_required": false,
+      "proxy_use": false,
+      "output": false
+    }
+  },
+  "inputs": {
+    "ensure_templates": {
+      "Type": "bool",
+      "Argument": "ensure_templates",
+      "Default": true,
+      "Description": "Automatically create missing Input files and default Config/OutputFormat.json.",
+      "Required": false
+    }
+  }
+}

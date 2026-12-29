@@ -1,0 +1,21 @@
+[
+  {
+    "Replace_Colon_with": ":",
+    "Generator": "<username>:<password>:<cookie>",
+    "CookieRefresher": "<username>:<password>:<cookie_new>",
+    "AccountChecker": "<username>:<password_new>:<cookie>",
+    "CookieChecker": "<username>:<password>:<cookie>",
+    "PassChanger": "<username>:<password_new>:<cookie_new>",
+    "GroupSniper": "<group_id>",
+    "Sniper": "<username>",
+    "ClaimedSnipes": "<username>:<password>:<cookie>",
+    "UpcToCookie": "<cookie>",
+    "Bruter": "<username>:<email>:<password_new>:<cookie>",
+    "AssetBooster": "<username>:<password>:<cookie>:<asset_id>",
+    "GamepassGenerator": "<username>:<gamepass_link>",
+    "EmailVerifier": "<username>:<password>:<email>:<email_password>:<cookie>",
+    "Drainer": "<total_drained>:<cookie>",
+    "PhoneVerifier": "<number>:<iso>:<username>:<cookie>",
+    "Humanizer": "<username>:<password>:<cookie>"
+  }
+]

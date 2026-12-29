@@ -1,0 +1,61 @@
+{
+  "info": {
+    "Name": "Visit Farm",
+    "Category": 4,
+    "Order": 4,
+    "mini_description": "Farms visits for a Roblox place using cookie accounts",
+    "ReadMe": "",
+    "info": {
+      "solver": false,
+      "cookies_required": true,
+      "output": false
+    }
+  },
+  "inputs": {
+    "amount": {
+      "Type": "number",
+      "Argument": "amount",
+      "Default": 100,
+      "Max": 1000000,
+      "Min": 1,
+      "Description": "Number of visits to farm. ( 0 for infinite )",
+      "Required": true
+    },
+    "threads": {
+      "Type": "number",
+      "Argument": "threads",
+      "Default": 5,
+      "Max": 100,
+      "Min": 1,
+      "Description": "Worker threads (concurrent clients).",
+      "Required": true
+    },
+    "target place_id": {
+      "Type": "number",
+      "Argument": "target",
+      "Description": "Target Place ID",
+      "Required": true
+    },
+    "terminate_after": {
+      "Type": "number",
+      "Argument": "terminate_after",
+      "Default": -1,
+      "Description": "Terminate client after seconds (-1 for random 10-60s)",
+      "Required": true
+    },
+    "launch_delay": {
+      "Type": "number",
+      "Argument": "launch_delay",
+      "Default": 3,
+      "Description": "Delay between client launches in seconds",
+      "Required": true
+    },
+    "like_game": {
+      "Type": "text",
+      "Argument": "vote_type",
+      "Default": "",
+      "Description": "Vote for the game (upvote for upvote, downvote for downvote, leave empty for none)",
+      "Required": false
+    }
+  }
+}

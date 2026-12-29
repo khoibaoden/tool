@@ -1,0 +1,25 @@
+{
+  "info": {
+    "Name": "Gamepass Buyer",
+    "Category": 4,
+    "Order": 5,
+    "mini_description": "Buys gamepasses from a username:URL list using the configured buying cookie",
+    "ReadMe": "",
+    "info": {
+      "solver": false,
+      "cookies_required": false,
+      "output": true
+    }
+  },
+  "inputs": {
+    "threads": {
+      "Type": "number",
+      "Argument": "threads",
+      "Default": 5,
+      "Max": 100,
+      "Min": 1,
+      "Description": "Threads allow a program to perform multiple tasks at the same time.",
+      "Required": true
+    }
+  }
+}

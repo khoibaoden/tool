@@ -1,0 +1,45 @@
+{
+  "info": {
+    "Name": "OpenRouter AI Utility",
+    "Category": 5,
+    "Order": 4,
+    "mini_description": "Run LLM prompt completions via OpenRouter using your configured API key",
+    "ReadMe": "# OpenRouter AI Utility\n\nNative NOTHINGTODO OpenRouter completion engine (`GenerateCompletion`).\n\n- Sends requests to `https://openrouter.ai/api/v1/chat/completions`.\n- Uses `Tool_Settings.openrouter_api_key` from `Config/EngineConfig.json` unless overridden with `--api_key`.\n- Defaults to `openai/gpt-oss-120b:free` and can append outputs to `/Output/AI/Response.txt`.",
+    "info": {
+      "solver": false,
+      "cookies_required": false,
+      "proxy_use": false,
+      "output": true
+    }
+  },
+  "inputs": {
+    "prompt": {
+      "Type": "multi_text",
+      "Argument": "prompt",
+      "Default": "",
+      "Description": "Prompt sent to the selected OpenRouter chat completion model.",
+      "Required": true
+    },
+    "model": {
+      "Type": "text",
+      "Argument": "model",
+      "Default": "openai/gpt-oss-120b:free",
+      "Description": "OpenRouter model identifier (defaults to openai/gpt-oss-120b:free).",
+      "Required": false
+    },
+    "api_key": {
+      "Type": "text",
+      "Argument": "api_key",
+      "Default": "",
+      "Description": "Optional override for Tool_Settings.openrouter_api_key in EngineConfig.json.",
+      "Required": false
+    },
+    "save_output": {
+      "Type": "bool",
+      "Argument": "save_output",
+      "Default": true,
+      "Description": "Append response text to Output/AI/Response.txt.",
+      "Required": false
+    }
+  }
+}

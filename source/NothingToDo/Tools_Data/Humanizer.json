@@ -1,0 +1,48 @@
+{
+  "info": {
+    "Name": "Account Humanizer",
+    "Category": 1,
+    "Order": 3,
+    "mini_description": "Humanizing Roblox accounts, making them more realistic.",
+    "ReadMe": "",
+    "info": {
+      "solver": false,
+      "cookies_required": true,
+      "output": true
+    }
+  },
+  "inputs": {
+    "amount": {
+      "Type": "number",
+      "Default": 0,
+      "Max": 0,
+      "Min": 0,
+      "Description": "Amount of Roblox accounts to humanize. ( 0 for infinite )",
+      "Required": true,
+      "Argument": "amount"
+    },
+    "threads": {
+      "Type": "number",
+      "Argument": "threads",
+      "Default": 100,
+      "Max": 10000,
+      "Min": 1,
+      "Description": "Threads allow a program to perform multiple tasks at the same time.",
+      "Required": true
+    },
+    "use ai": {
+      "Type": "bool",
+      "Default": true,
+      "Argument": "use_ai",
+      "Description": "use ai to generate realistic descriptions",
+      "Required": false
+    },
+    "realistic display": {
+      "Type": "bool",
+      "Default": true,
+      "Argument": "realistic_display",
+      "Description": "give the account realistic display name",
+      "Required": false
+    }
+  }
+}

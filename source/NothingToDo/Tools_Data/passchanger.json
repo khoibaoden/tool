@@ -1,0 +1,41 @@
+{
+  "info": {
+    "Name": "Password Changer",
+    "Category": 1,
+    "Order": 4,
+    "mini_description": "Automatically change passwords for a list of Roblox accounts.",
+    "ReadMe": "",
+    "info": {
+      "solver": false,
+      "cookies_required": true,
+      "output": true
+    }
+  },
+  "inputs": {
+    "amount": {
+      "Type": "number",
+      "Default": 0,
+      "Max": 0,
+      "Min": 0,
+      "Description": "Amount of Roblox accounts to humanize. ( 0 for infinite )",
+      "Required": true,
+      "Argument": "amount"
+    },
+    "threads": {
+      "Type": "number",
+      "Argument": "threads",
+      "Default": 100,
+      "Max": 10000,
+      "Min": 1,
+      "Description": "Threads allow a program to perform multiple tasks at the same time.",
+      "Required": true
+    },
+    "new password template": {
+      "Type": "text",
+      "Argument": "password_template",
+      "Default": "NothingToDoPass",
+      "Description": "Base template for new passwords. Example: {template}@8K21",
+      "Required": false
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "info": {
+    "Name": "Place Auto Uploader",
+    "Category": 3,
+    "Order": 6,
+    "mini_description": "Uploads .rbxl place files to every cookie in the pool",
+    "ReadMe": "",
+    "info": {
+      "solver": true,
+      "cookies_required": true,
+      "output": true
+    }
+  },
+  "inputs": {
+    "threads": {
+      "Type": "number",
+      "Argument": "threads",
+      "Default": 100,
+      "Max": 10000,
+      "Min": 1,
+      "Description": "Threads allow a program to perform multiple tasks at the same time.",
+      "Required": true
+    },
+    "rbxl name": {
+      "Type": "text",
+      "Argument": "rbxl_name",
+      "Description": "Place file name inside Input/UploaderAssets/PlaceUploader/ (.rbxl optional)",
+      "Required": true
+    }
+  }
+}

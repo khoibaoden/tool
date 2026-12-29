@@ -1,0 +1,40 @@
+{
+  "info": {
+    "Name": "Group Sniper",
+    "Category": 3,
+    "Order": 4,
+    "mini_description": "Mass scan for empty groups",
+    "ReadMe": "",
+    "info": {
+      "solver": false,
+      "cookies_required": false,
+      "output": true
+    }
+  },
+  "inputs": {
+    "amount": {
+      "Type": "number",
+      "Default": 0,
+      "Max": 0,
+      "Min": 0,
+      "Description": "Number of found groups. ( 0 for infinite )",
+      "Required": true,
+      "Argument": "amount"
+    },
+    "threads": {
+      "Type": "number",
+      "Argument": "threads",
+      "Default": 100,
+      "Max": 10000,
+      "Min": 1,
+      "Description": "Threads allow a program to perform multiple tasks at the same time.",
+      "Required": true
+    },
+    "start_id": {
+      "Type": "number",
+      "Argument": "start_id",
+      "Description": "The group ID to start scanning from.",
+      "Required": true
+    }
+  }
+}

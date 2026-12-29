@@ -1,0 +1,24 @@
+{
+  "info": {
+    "Name": "Check Solver Balance",
+    "Category": 5,
+    "Order": 2,
+    "mini_description": "Query live solves & balance across all 6 configured CAPTCHA providers",
+    "ReadMe": "# Check Solver Balance\n\nReconstructed from `WC93B1mv.RngD_R86MY6` (`0x14076dfa0`) and `anon_15782..15787`.\n\nSupports **Rosolve**, **Devious**, **Cds**, **Funbypass**, **Wtfsolver**, and **Solvex** (`Solvers_Keys` in `EngineConfig.json`).",
+    "info": {
+      "solver": true,
+      "cookies_required": false,
+      "proxy_use": false,
+      "output": false
+    }
+  },
+  "inputs": {
+    "check_all": {
+      "Type": "bool",
+      "Argument": "all",
+      "Default": true,
+      "Description": "Query every solver with a non-empty key instead of only DefaultSolver.",
+      "Required": false
+    }
+  }
+}

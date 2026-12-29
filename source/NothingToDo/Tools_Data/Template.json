@@ -1,0 +1,67 @@
+{
+  "info": {
+    "Name" : "Account Generator",
+    "Category" : 1,
+    "Order" : 1,
+    "mini_description": "Mass generate Roblox accounts/cookies",
+    "ReadMe" : "",
+    "info": {
+      "solver": true,
+      "cookies_required": false,
+      "output": true
+    }
+  },
+  "inputs": {
+    "amount" : {
+        "Type" : "number",
+        "Default" : 0,
+        "Max" : 0,
+        "Min" : 0,
+        "Description" : "Amount of Roblox accounts to generate. ( 0 for infinite )",
+        "Required" : true
+    },
+    "threads": {
+        "Type" : "number",
+        "Argument" : "thrads",
+        "Default" : 100,
+        "Max" : 10000,
+        "Min" : 1,
+        "Description" : "Threads allow a program to perform multiple tasks at the same time.",
+        "Required" : true
+    },
+    "username template" : {
+        "Type" : "text",
+        "Argument" : "Utemp",
+        "Description" : "Usernames will be generated like {INPUT}_26JK1",
+        "Required" : false
+    },
+    "password template" : {
+        "Type" : "text",
+        "Argument" : "Ptemp",
+        "Description" : "Passwords will be generated like {INPUT}_31ADX",
+        "Required" : false
+    },
+
+    "use list" : {
+        "Type" : "bool",
+        "Default" : false,
+        "Argument" : "boolexample",
+        "Description" : "weither to use the username list",
+        "Required" : false
+    },
+    "Description": {
+        "Type" : "multi_text",
+        "Argument" : "multiexample",
+        "Description" : "auto set description to the generated account",
+        "Required" : false
+    },
+    "username List" : {
+        "Type" : "upload",
+        "path" : "",
+        "Argument" : "pathexample",
+        "Extension" : ".txt|.csv",
+        "Description" : "List will be used when generating accounts",
+        "Required" : false
+    }
+  }
+}

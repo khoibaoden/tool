@@ -1,0 +1,34 @@
+{
+  "info": {
+    "Name": "Robux Drainer",
+    "Category": 4,
+    "Order": 3,
+    "mini_description": "Automates the draining of Robux from cookies to a target",
+    "ReadMe": "",
+    "info": {
+      "solver": false,
+      "cookies_required": true,
+      "output": false
+    }
+  },
+  "inputs": {
+    "amount": {
+      "Type": "number",
+      "Default": 0,
+      "Max": 0,
+      "Min": 0,
+      "Description": "Number of successful drains. ( 0 for infinite )",
+      "Required": true,
+      "Argument": "amount"
+    },
+    "threads": {
+      "Type": "number",
+      "Argument": "threads",
+      "Default": 100,
+      "Max": 10000,
+      "Min": 1,
+      "Description": "Threads allow a program to perform multiple tasks at the same time.",
+      "Required": true
+    }
+  }
+}

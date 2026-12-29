@@ -1,0 +1,40 @@
+{
+  "info": {
+    "Name": "Mass Friender",
+    "Category": 2,
+    "Order": 1,
+    "mini_description": "Use the cookie pool to mass send friend requests",
+    "ReadMe": "",
+    "info": {
+      "solver": false,
+      "cookies_required": true,
+      "output": false
+    }
+  },
+  "inputs": {
+    "amount": {
+      "Type": "number",
+      "Default": 0,
+      "Max": 0,
+      "Min": 0,
+      "Description": "Amount of valids before stopping. ( 0 for infinite )",
+      "Required": true,
+      "Argument": "amount"
+    },
+    "threads": {
+      "Type": "number",
+      "Argument": "threads",
+      "Default": 100,
+      "Max": 10000,
+      "Min": 1,
+      "Description": "Threads allow a program to perform multiple tasks at the same time.",
+      "Required": true
+    },
+    "target user_id": {
+      "Type": "number",
+      "Argument": "target",
+      "Description": "targeted user id",
+      "Required": true
+    }
+  }
+}

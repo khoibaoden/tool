@@ -1,0 +1,40 @@
+{
+  "info": {
+    "Name": "Mass Follower",
+    "Category": 2,
+    "Order": 2,
+    "mini_description": "Mass follow a user account, growing there follower count",
+    "ReadMe": "",
+    "info": {
+      "solver": true,
+      "cookies_required": true,
+      "output": false
+    }
+  },
+  "inputs": {
+    "amount": {
+      "Type": "number",
+      "Default": 0,
+      "Max": 0,
+      "Min": 0,
+      "Description": "Number of successful follows. ( 0 for infinite )",
+      "Required": true,
+      "Argument": "amount"
+    },
+    "threads": {
+      "Type": "number",
+      "Argument": "threads",
+      "Default": 100,
+      "Max": 10000,
+      "Min": 1,
+      "Description": "Threads allow a program to perform multiple tasks at the same time.",
+      "Required": true
+    },
+    "target user_id": {
+      "Type": "number",
+      "Argument": "target",
+      "Description": "targeted user id",
+      "Required": true
+    }
+  }
+}

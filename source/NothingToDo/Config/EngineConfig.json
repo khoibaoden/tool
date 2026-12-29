@@ -1,0 +1,85 @@
+{
+  "Bruter": {
+    "ChangePasswords": false,
+    "PassValidsToChecker": true
+  },
+  "CookieChecker": {
+    "InDepthChecker": false
+  },
+  "CustomSolver": {
+    "host": "localhost:8080"
+  },
+  "Drainer": {
+    "GameId_GamePass_location": 0,
+    "MainAccountCookie": "",
+    "User_Browser_Cookies": ""
+  },
+  "ForumSpammer": {
+    "AutoJoin": true
+  },
+  "GamepassBuyer": {
+    "BuyingGamePass": ""
+  },
+  "GameplaceMassUploader": {
+    "Custome_Description": "",
+    "Custome_Name": "",
+    "GameSettings": {
+      "allowPrivateServers": true,
+      "genre": "All",
+      "isForSale": false,
+      "playableDevices": [
+        "Computer",
+        "Phone",
+        "Tablet"
+      ],
+      "price": null,
+      "privateServerPrice": 0,
+      "universeAvatarType": "MorphToR6"
+    },
+    "UseAI": true
+  },
+  "Generator": {
+    "PasswordBase": "rnd",
+    "UsernameGenerator": "v2",
+    "Usertemplate": "rnd"
+  },
+  "Humanizer": {
+    "RealisticDisplayes": true,
+    "UseAI": true
+  },
+  "IgnoreThis": {
+    "EngineConfigV": "2.17.0"
+  },
+  "PhoneVerif": {
+    "5sim": ""
+  },
+  "Solvers_Keys": {
+    "Anysolver": "",
+    "Cds": "",
+    "Cds2": "",
+    "Devious": "",
+    "Funbypass": "",
+    "Rosolve": "",
+    "Solvex": "",
+    "Wtfsolver": ""
+  },
+  "Tool_Settings": {
+    "AskForThreads": true,
+    "ChangePassworsToBase": "NothingToDoPass",
+    "DefaultSolver": "Rosolve",
+    "DefaultThreads": 50,
+    "DiscordRPC": false,
+    "HttpTimeOut": 50,
+    "OpenInputFolder": false,
+    "PrintSolvingCaptcha": true,
+    "ProxyTest": true,
+    "RetryCount": 3,
+    "RetryDelay": 1,
+    "RetryLogging": true,
+    "ShowErrors": true,
+    "SolveCaptchaWithSolver": true,
+    "WarningOnUnstableSolver": true,
+    "Webhook": "",
+    "openrouter_api_key": ""
+  }
+}

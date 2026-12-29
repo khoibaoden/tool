@@ -1,0 +1,38 @@
+{
+  "info": {
+    "Name": "Mass Up/Down Voter",
+    "Category": 2,
+    "Order": 6,
+    "mini_description": "Votes on an asset from every cookie in the pool",
+    "ReadMe": "",
+    "info": {
+      "solver": false,
+      "cookies_required": true,
+      "output": false
+    }
+  },
+  "inputs": {
+    "threads": {
+      "Type": "number",
+      "Argument": "threads",
+      "Default": 100,
+      "Max": 10000,
+      "Min": 1,
+      "Description": "Threads allow a program to perform multiple tasks at the same time.",
+      "Required": true
+    },
+    "asset id": {
+      "Type": "number",
+      "Argument": "asset_id",
+      "Description": "asset id",
+      "Required": true
+    },
+    "down vote (no for UpVote)": {
+      "Type": "bool",
+      "Argument": "downvote",
+      "Default": false,
+      "Description": "down vote (no for UpVote)",
+      "Required": false
+    }
+  }
+}

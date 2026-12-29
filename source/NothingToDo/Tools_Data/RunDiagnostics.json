@@ -1,0 +1,58 @@
+{
+  "info": {
+    "Name": "Run Diagnostics",
+    "Category": 5,
+    "Order": 1,
+    "mini_description": "Concurrent proxy connectivity latency probe & solver health check",
+    "ReadMe": "# Run Diagnostics\n\nReconstructed from `hdyirviKj.PNTrE58L` (`0x1407a0fa0`) and `hdyirviKj.MMTQ6wF` (`0x1407a0920`).\n\n- Tests proxies from `/Input/Proxies.txt` concurrently against `https://www.google.com`.\n- Streams live `Tested`, `Alive`, `Dead`, and `AvgPingMs` telemetry to `:8221/stats`.\n- Optionally writes reachable proxies to `/Output/Diagnostics/WorkingProxies.txt` and queries configured solver balances.",
+    "info": {
+      "solver": true,
+      "cookies_required": false,
+      "proxy_use": true,
+      "output": true
+    }
+  },
+  "inputs": {
+    "threads": {
+      "Type": "number",
+      "Argument": "threads",
+      "Default": 25,
+      "Min": 1,
+      "Max": 200,
+      "Description": "Concurrent proxy probe workers.",
+      "Required": true
+    },
+    "proxy_limit": {
+      "Type": "number",
+      "Argument": "limit",
+      "Default": 100,
+      "Min": 0,
+      "Max": 0,
+      "Description": "Maximum number of proxies to check (0 for all loaded lines).",
+      "Required": true
+    },
+    "timeout_sec": {
+      "Type": "number",
+      "Argument": "timeout",
+      "Default": 8,
+      "Min": 1,
+      "Max": 60,
+      "Description": "Per-proxy HTTP timeout in seconds.",
+      "Required": true
+    },
+    "test_solvers": {
+      "Type": "bool",
+      "Argument": "test_solvers",
+      "Default": true,
+      "Description": "Also verify API balances for configured CAPTCHA solver keys.",
+      "Required": false
+    },
+    "save_working": {
+      "Type": "bool",
+      "Argument": "save_working",
+      "Default": true,
+      "Description": "Save passing proxies to Output/Diagnostics/WorkingProxies.txt.",
+      "Required": false
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "info": {
+    "Name": "Mass Leaver",
+    "Category": 3,
+    "Order": 2,
+    "mini_description": "Mass leave a group using the target group id",
+    "ReadMe": "",
+    "info": {
+      "solver": false,
+      "cookies_required": true,
+      "output": false
+    }
+  },
+  "inputs": {
+    "amount": {
+      "Type": "number",
+      "Default": 0,
+      "Max": 0,
+      "Min": 0,
+      "Description": "Number of successful leaves. (0 for infinite)",
+      "Required": true,
+      "Argument": "amount"
+    },
+    "threads": {
+      "Type": "number",
+      "Argument": "threads",
+      "Default": 100,
+      "Max": 10000,
+      "Min": 1,
+      "Description": "Threads allow a program to perform multiple tasks at the same time.",
+      "Required": true
+    },
+    "target": {
+      "Type": "number",
+      "Argument": "target",
+      "Description": "Target group ID to mass leave.",
+      "Required": true
+    }
+  }
+}

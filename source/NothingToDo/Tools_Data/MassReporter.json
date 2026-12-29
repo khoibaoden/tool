@@ -1,0 +1,53 @@
+{
+  "info": {
+    "Name": "Mass Reporter",
+    "Category": 4,
+    "Order": 3,
+    "mini_description": "Mass report a target to increase visibility to the moderation team",
+    "ReadMe": "",
+    "info": {
+      "solver": true,
+      "cookies_required": true,
+      "output": false
+    }
+  },
+  "inputs": {
+    "amount": {
+      "Type": "number",
+      "Default": 0,
+      "Max": 0,
+      "Min": 0,
+      "Description": "Number of successful joins. ( 0 for infinite )",
+      "Required": true,
+      "Argument": "amount"
+    },
+    "threads": {
+      "Type": "number",
+      "Argument": "threads",
+      "Default": 100,
+      "Max": 10000,
+      "Min": 1,
+      "Description": "Threads allow a program to perform multiple tasks at the same time.",
+      "Required": true
+    },
+    "report_type": {
+      "Type": "text",
+      "Argument": "report_type",
+      "Description": "Type of report (user, game, or group).",
+      "Required": true
+    },
+    "target": {
+      "Type": "text",
+      "Argument": "target",
+      "Description": "Target ID to report (user, game, or group id).",
+      "Required": true
+    },
+    "message": {
+      "Type": "text",
+      "Argument": "message",
+      "Default": "RPD",
+      "Description": "Report message or reason, RPD for reportDB",
+      "Required": true
+    }
+  }
+}

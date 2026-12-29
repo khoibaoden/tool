@@ -1,0 +1,17 @@
+{
+  "UI_Settings": {
+    "Theme": "dark",
+    "Language": "en",
+    "SidebarCollapsed": false,
+    "DefaultView": "Home",
+    "FavoriteTools": [],
+    "Execution": {
+      "LogDeletionThreshold": 2000,
+      "PerformancePollIntervalSeconds": 1
+    }
+  },
+  "Notifications": {
+    "DesktopNotifications": true,
+    "DiscordRPC": false
+  }
+}

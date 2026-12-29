@@ -1,0 +1,155 @@
+================================================================================
+                        NOTHINGTODO v2.17.0 - HƯỚNG DẪN SỬ DỤNG
+                 Cộng đồng: https://discord.gg/clonmarket
+                 Owner Discord: n4thingtodo
+================================================================================
+
+1. YÊU CẦU HỆ THỐNG
+--------------------------------------------------------------------------------
+- Hệ điều hành: Windows 10 / Windows 11 (64-bit).
+- Microsoft Edge WebView2 Runtime (có sẵn trên Windows 11; nếu Windows 10 thiếu,
+  tải bản Evergreen Bootstrapper từ trang chủ Microsoft).
+- Node.js 20+ (CHỈ bắt buộc nếu bạn dùng 2 module: Place Auto Uploader và
+  Model Auto Uploader; 38 module còn lại chạy độc lập hoàn toàn trong .exe).
+- Lưu ý Antivirus & Chống dịch ngược: File NOTHINGTODO.exe đã được biên dịch
+  làm rối (garble), mã hóa tài nguyên nội bộ AES-256-GCM và bật lớp bảo vệ
+  anti-debug ở tầng PE/Kernel. Nếu Windows Defender báo nhầm file lạ, hãy thêm
+  thư mục tool vào Exclusion. KHÔNG chạy tool dưới các trình debug/reversing
+  (x64dbg, IDA, OllyDbg, WinDbg...) vì cơ chế bảo vệ sẽ tự ngắt tiến trình.
+
+
+2. CẤU TRÚC THƯ MỤC LÀM VIỆC
+--------------------------------------------------------------------------------
+  NOTHINGTODO.exe           File chạy chính (chứa sẵn cả GUI Desktop & Engine CLI)
+  HUONG_DAN_SU_DUNG.txt     Tài liệu hướng dẫn này
+  Config\
+    EngineConfig.json       Cấu hình Solver Key, Proxy, Retry, Timeout, Webhook
+    OutputFormat.json       Định dạng dòng xuất kết quả của từng module
+    UIConfig.json           Cấu hình giao diện (Dark/Light, ngôn ngữ, yêu thích)
+  Input\
+    Cookies.txt             Mỗi dòng 1 cookie .ROBLOSECURITY (hoặc user:pass:cookie)
+    Proxies.txt             Mỗi dòng 1 proxy (ip:port hoặc user:pass@ip:port hoặc URL)
+    Combos.txt              Định dạng username:password
+    Upc.txt                 Định dạng username:password:cookie
+    Upg.txt                 Định dạng username:gamepass_url_hoặc_id
+    Gamepasses.txt          Danh sách link/ID gamepass mục tiêu
+    GroupIds.txt            Mỗi dòng 1 Group ID
+    RproCookies.txt         Cookie tài khoản dùng cho RoPro Rep Botter
+    Usernames.txt           Danh sách username (mỗi dòng 1 tên) cho Account Sniper
+    UploaderAssets\
+      PlaceUploader\        Đặt file .rbxl tại đây cho Place Auto Uploader
+      RbxmUploader\         Đặt file .rbxm tại đây cho Model Auto Uploader
+  Internal\
+    NtdUploader.js          Script Node hỗ trợ upload Place/Model (tự động tạo)
+  Output\                   Kết quả thành công/lỗi tự động lưu theo từng module
+
+
+3. KHỞI ĐỘNG NHANH (3 BƯỚC)
+--------------------------------------------------------------------------------
+Bước 1: Mở file Config\EngineConfig.json (hoặc mở tab Settings trong app):
+  - Điền API Key của dịch vụ giải CAPTCHA bạn dùng vào mục "Solvers_Keys":
+    Rosolve, Devious, Cds, Cds2, Funbypass, Wtfsolver, Solvex, Anysolver.
+  - Chọn solver mặc định ở "DefaultSolver" (ví dụ: "Rosolve").
+  - Nếu dùng Proxy: để "ProxyTest": true và nạp proxy vào Input\Proxies.txt.
+    Nếu không dùng Proxy hoặc proxy tự do: có thể bật/tắt tùy nhu cầu.
+  - Tùy chỉnh "DefaultThreads" (mặc định 50), "RetryCount" (mặc định 3),
+    "RetryDelay" (giây), "Webhook" (Discord Webhook URL) hoặc "openrouter_api_key".
+
+Bước 2: Chuẩn bị file đầu vào tương ứng trong thư mục Input\:
+  - Ví dụ kiểm tra cookie: dán danh sách vào Input\Cookies.txt.
+  - Ví dụ check acc combo: dán username:password vào Input\Combos.txt.
+  - Ví dụ đổi pass: dán username:password:cookie vào Input\Upc.txt (hoặc Cookies.txt).
+
+Bước 3: Chạy file NOTHINGTODO.exe:
+  - Chế độ giao diện Desktop: nhấp đúp NOTHINGTODO.exe.
+  - Chọn module cần chạy ở thanh bên trái hoặc bấm Ctrl+K để mở Command Palette
+    tìm nhanh bất kỳ module nào trong 40 module.
+  - Điền thông số -> bấm Execute (hoặc Ctrl+Enter) -> theo dõi log trực tiếp &
+    tỉ lệ % PASS trên thanh Telemetry / Runtime Console.
+
+
+4. PHÍM TẮT GIAO DIỆN DESKTOP
+--------------------------------------------------------------------------------
+  Ctrl+K / Cmd+K       Mở Command Palette (nhảy nhanh tới 40 module hoặc thư mục)
+  Ctrl+F / Cmd+F       Tìm kiếm module ở thanh Sidebar
+  Ctrl+Enter           Chạy ngay module đang mở ở tab Configure
+  Esc                  Xóa ô tìm kiếm / Đóng Palette hoặc Drawer thông báo
+
+
+5. DANH SÁCH 40 MODULE HỖ TRỢ
+--------------------------------------------------------------------------------
+[01] ACCOUNTS & CHECKERS (11 modules)
+  - Account Checker          Check combo username:password & scrape tài sản (Robux, Groups...)
+  - Account Generator        Tạo tài khoản Roblox hàng loạt (hỗ trợ giới hạn --amount)
+  - Account Humanizer        Tự động tùy biến tài khoản cho giống người dùng thật
+  - Cookie Checker           Kiểm tra cookie sống/chết & thông tin chi tiết tài khoản
+  - Cookie Refresher         Làm mới cookie để kéo dài thời hạn sử dụng
+  - Email Verifier           Xác minh email hàng loạt cho pool cookie
+  - Mass Description Changer Đổi mô tả hồ sơ (bio) cho toàn bộ cookie
+  - Password Changer         Đổi mật khẩu hàng loạt từ danh sách Upc/Cookies
+  - Phone Verifier           Xác minh số điện thoại hàng loạt (hỗ trợ 5sim key)
+  - UpcToCookie              Chuyển đổi combo username:password thành cookie
+  - Warning Bypasser         Gỡ cảnh báo/khôi phục tài khoản bị cảnh cáo nhẹ
+
+[02] SOCIAL & PROFILE (6 modules)
+  - Link Setter              Gắn liên kết mạng xã hội cho hàng loạt tài khoản
+  - Mass Display Changer     Đổi Display Name hàng loạt cho toàn bộ cookie
+  - Mass Follower            Tăng lượt follow cho user mục tiêu (cần solver)
+  - Mass Friender            Gửi lời mời kết bạn hàng loạt từ pool cookie
+  - Mass Up/Down Voter       Bình chọn Like/Dislike asset bằng toàn bộ cookie
+  - RoPro Rep Botter         Tăng hoặc giảm điểm uy tín RoPro trên profile
+
+[03] GROUPS, ASSETS & UPLOADERS (11 modules)
+  - Asset Inserter           Thêm asset/item vào kho đồ của từng cookie
+  - Clothing Scraper         Tải toàn bộ template Áo/Quần (.png) của một Group ID
+  - Group Botter             Tham gia nhóm hàng loạt để tăng thành viên (cần solver)
+  - Group Forum Spammer      Tham gia nhóm & đăng bài lên wall/forum nhóm
+  - Group Shout Liker        Thả tim/like thông báo Shout của group
+  - Group Sniper             Quét tìm các group vô chủ có thể claim
+  - Mass Favorite            Favorite asset hoặc bundle từ pool cookie
+  - Mass Leaver              Rời group hàng loạt theo Group ID chỉ định
+  - Model Auto Uploader      Upload hàng loạt file .rbxm (cần Node.js 20+ & đặt file ở Input\UploaderAssets\RbxmUploader)
+  - Place Auto Uploader      Upload hàng loạt file .rbxl (cần Node.js 20+ & đặt file ở Input\UploaderAssets\PlaceUploader)
+  - Place Mass Favorite      Favorite một Place/Game ID từ pool cookie
+
+[04] MONETIZATION & UTILITIES (7 modules)
+  - Account Sniper           Quét & săn username đẹp/ngắn từ Usernames.txt
+  - Gamepass Buyer           Mua gamepass từ danh sách Upg.txt / Gamepasses.txt
+  - Gamepass Generator       Tạo gamepass hàng loạt trên place từ mỗi cookie
+  - Mass Reporter            Báo cáo mục tiêu hàng loạt từ pool cookie
+  - Private Server Generator Tạo link VIP/Private Server hàng loạt cho 1 Place
+  - Robux Drainer            Chuyển/rút Robux từ danh sách cookie về tài khoản nhận
+  - Visit Farm               Cày lượt truy cập (visit) cho Place từ cookie
+
+[05] DIAGNOSTICS, AI & SYSTEM (5 modules)
+  - Check Solver Balance     Kiểm tra số dư/tình trạng của các CAPTCHA Solver đã nhập
+  - Discord RPC & Webhook    Kiểm tra kết nối Discord Rich Presence & Webhook embed
+  - Input & Output Audit     Kiểm tra đủ file Input\*.txt, Internal\NtdUploader.js và OutputFormat.json
+  - OpenRouter AI Utility    Chạy prompt AI qua OpenRouter bằng key cấu hình
+  - Run Diagnostics          Đo tốc độ proxy hàng loạt & kiểm tra sức khỏe Solver
+
+
+6. SỬ DỤNG QUA DÒNG LỆNH (CLI / SCRIPT TỰ ĐỘNG)
+--------------------------------------------------------------------------------
+Bạn có thể gọi trực tiếp NOTHINGTODO.exe trong CMD hoặc PowerShell mà không cần mở GUI:
+  NOTHINGTODO.exe --engine
+  NOTHINGTODO.exe --list-modules
+  NOTHINGTODO.exe --tool "Input & Output Audit"
+  NOTHINGTODO.exe --tool "Run Diagnostics" --threads 50
+  NOTHINGTODO.exe --tool "Account Generator" --amount 10 --threads 20
+
+
+7. XỬ LÝ SỰ CỐ THƯỜNG GẶP
+--------------------------------------------------------------------------------
+- Lỗi thiếu WebView2 khi mở GUI: Cài Microsoft Edge WebView2 Runtime bản x64 rồi mở lại.
+- Lỗi Place/Model Auto Uploader báo thiếu node: Cài Node.js 20+ (https://nodejs.org) và
+  kiểm tra lệnh `node -v` chạy được trong CMD.
+- Bị lỗi Proxy chết / Timeout: Chạy module "Run Diagnostics" trước để lọc proxy sống ra
+  Output\Diagnostics\WorkingProxies.txt rồi copy lại vào Input\Proxies.txt.
+- Lỗi Solver không giải được CAPTCHA: Chạy "Check Solver Balance" để kiểm tra API key,
+  số dư và tên DefaultSolver trong Config\EngineConfig.json (phân biệt chữ hoa đầu như
+  "Rosolve", "Funbypass", "Solvex", "Anysolver").
+- Cần hỗ trợ, cập nhật bản mới hoặc báo lỗi:
+  + Discord Server: https://discord.gg/clonmarket
+  + Owner Discord:  n4thingtodo
+================================================================================

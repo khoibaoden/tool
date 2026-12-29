@@ -1,0 +1,31 @@
+{
+  "info": {
+    "Name": "Clothing Scraper",
+    "Category": 3,
+    "Order": 10,
+    "mini_description": "Downloads every shirt/pants asset owned by a group",
+    "ReadMe": "",
+    "info": {
+      "solver": false,
+      "cookies_required": false,
+      "output": true
+    }
+  },
+  "inputs": {
+    "threads": {
+      "Type": "number",
+      "Argument": "threads",
+      "Default": 5,
+      "Max": 100,
+      "Min": 1,
+      "Description": "Threads allow a program to perform multiple tasks at the same time.",
+      "Required": true
+    },
+    "group id:": {
+      "Type": "number",
+      "Argument": "group_id",
+      "Description": "group id:",
+      "Required": true
+    }
+  }
+}

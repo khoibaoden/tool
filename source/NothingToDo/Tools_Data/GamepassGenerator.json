@@ -1,0 +1,44 @@
+{
+  "info": {
+    "Name": "Gamepass Generator",
+    "Category": 4,
+    "Order": 7,
+    "mini_description": "Creates a gamepass on a place from every cookie",
+    "ReadMe": "",
+    "info": {
+      "solver": false,
+      "cookies_required": true,
+      "output": true
+    }
+  },
+  "inputs": {
+    "threads": {
+      "Type": "number",
+      "Argument": "threads",
+      "Default": 5,
+      "Max": 100,
+      "Min": 1,
+      "Description": "Threads allow a program to perform multiple tasks at the same time.",
+      "Required": true
+    },
+    "Gamepass price": {
+      "Type": "number",
+      "Argument": "price",
+      "Default": 1,
+      "Description": "Gamepass price",
+      "Required": true
+    },
+    "universe_id": {
+      "Type": "number",
+      "Argument": "universe_id",
+      "Description": "Target Universe ID (optional: auto-detects from place_id or account's own game if blank).",
+      "Required": false
+    },
+    "place_id": {
+      "Type": "number",
+      "Argument": "place_id",
+      "Description": "Optional Place ID to resolve Universe ID automatically when universe_id is omitted.",
+      "Required": false
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "info": {
+    "Name": "Model Auto Uploader",
+    "Category": 3,
+    "Order": 7,
+    "mini_description": "Uploads .rbxm model files to every cookie in the pool",
+    "ReadMe": "",
+    "info": {
+      "solver": true,
+      "cookies_required": true,
+      "output": true
+    }
+  },
+  "inputs": {
+    "threads": {
+      "Type": "number",
+      "Argument": "threads",
+      "Default": 100,
+      "Max": 10000,
+      "Min": 1,
+      "Description": "Threads allow a program to perform multiple tasks at the same time.",
+      "Required": true
+    },
+    "rbxm name": {
+      "Type": "text",
+      "Argument": "rbxm_name",
+      "Description": "Model file name inside Input/UploaderAssets/RbxmUploader/ (.rbxm optional)",
+      "Required": true
+    }
+  }
+}
